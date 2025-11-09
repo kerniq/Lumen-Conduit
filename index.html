@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Проводник Света</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <main id="page-main" class="page active">
+            <header>
+                <h1>Lumen Conduit</h1>
+                <div class="global-counter">
+                    <span id="global-count">14,821</span>
+                    <p>ИСКРА ЗАЖГЛАСЬ СЕГОДНЯ</p>
+                </div>
+            </header>
+            
+            <div class="action-buttons">
+                <button id="btn-add-light" class="btn-primary">
+                    + Я ЗАЖЁГ СВЕТ
+                </button>
+                <button id="btn-found-light" class="btn-secondary">
+                    ? Я НАШЁЛ СВЕТ
+                </button>
+            </div>
+
+            <div class="map-container">
+                <h3>Карта Света</h3>
+                <div class="map-placeholder">
+                    
+                    <p>(Это прототип. В полной версии здесь была бы интерактивная тепловая карта.)</p>
+                </div>
+            </div>
+        </main>
+
+        <section id="page-found" class="page">
+            <h2>Поток Света</h2>
+            <p>Здесь будет анонимная лента найденных записок. Для этого прототипа мы возвращаемся на главный экран.</p>
+            <button class="btn-back" data-target="page-main">Назад</button>
+        </section>
+
+        <section id="page-tools" class="page">
+            <h2>Инструментарий</h2>
+            <div class="truth-generator">
+                <h3>Генератор Истин</h3>
+                <p>Не знаете, что написать? Нажмите для получения Искры.</p>
+                <button id="btn-get-truth" class="btn-primary">Дай мне Искру</button>
+                <blockquote id="truth-output">
+                    "Твое 'сегодня' — не твое 'всегда'."
+                </blockquote>
+            </div>
+            <div class="manifesto">
+                <h3>Манифест</h3>
+                <p>Мы — Светоносцы. Мы не поклоняемся богам и не строим храмов. Наш храм — это путь, по которому ежедневно идут люди...</p>
+            </div>
+        </section>
+
+        <nav class="bottom-nav">
+            <button class="nav-btn active" data-target="page-main">🏠 Главная</button>
+            <button class="nav-btn" data-target="page-tools">🛠️ Инструменты</button>
+        </nav>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
